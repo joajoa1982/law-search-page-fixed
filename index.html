@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="행정정보 통합관리 기본법 조항 검색 및 열람 페이지">
+  <title>행정정보 통합관리 기본법 | 조항 검색</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#articles">조항 목록으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">부처 직원용 법령 검색</p>
+      <h1>(가상) 행정정보 통합관리 기본법</h1>
+      <p class="law-meta">[시행 2026. 7. 1.] [법률 제99999호, 2026. 6. 1., 가상 제정]</p>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="search-panel" aria-labelledby="search-heading">
+      <div>
+        <h2 id="search-heading">법령 조항 검색</h2>
+        <p>장 제목, 조 번호, 조항 제목 또는 본문에 포함된 단어를 검색합니다.</p>
+      </div>
+
+      <div class="search-row">
+        <div class="search-box">
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m21 21-4.35-4.35m2.35-5.65a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" />
+          </svg>
+          <label class="sr-only" for="searchInput">법령 조항 검색어</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="예: 행정안전부장관, 개인정보, 과태료"
+            autocomplete="off"
+          >
+          <button id="clearButton" class="clear-button" type="button" hidden>지우기</button>
+        </div>
+        <p id="resultCount" class="result-count" role="status" aria-live="polite">결과 15건</p>
+      </div>
+    </section>
+
+    <section id="articles" class="article-grid" aria-label="법령 조항 목록"></section>
+
+    <section id="emptyState" class="empty-state" hidden>
+      <strong>검색 결과가 없습니다.</strong>
+      <p>다른 키워드로 검색해 보세요.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>이 페이지의 법령은 교육용 가상 자료이며 실제 법령이 아닙니다.</p>
+  </footer>
+</body>
+</html>
